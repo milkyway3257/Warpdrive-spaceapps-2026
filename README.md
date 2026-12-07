@@ -20,7 +20,7 @@ SafeSow is a free, bilingual web app that tells smallholder rice farmers in **Da
 
 **Farmer layer (3 taps):**
 1. **Where is your farm?** Pick one of 4 zones, type your hectares or **mark your plots** on a satellite photo (tap corners, drag to adjust) or **walk the edge with the phone's GPS**. The app computes the area, tells you which zone you are in, and uses terrain height to say whether the plot is **low or high**. **"Where does water pool?"** colours the lower (blue) and higher (green) ground around you.
-2. **My farm:** saved plots (renamable), total hectares, low/high ground, link to Google Maps. Stored **only on the phone**.
+2. **My farm:** saved plots (renamable), total hectares, low/high ground, link to Google Maps, and **📋 Copy for the report** (one line with the plot corners, zone and hectares, to paste into the per-farmer report spreadsheet or send by WhatsApp). Stored **only on the phone**.
 3. **What do you need?** *I'm going to sow* or *My field flooded*, with the El Niño switch set by the ERFEN warning.
 4. **What to do:** traffic-light result, flood gauge and probability, 3–4 short actions, **3 El Niño duration scenarios** (ends in December / April / June), a **12-hour rain outlook** with what to do today, **🔊 Listen** (read aloud), sources, and **share by WhatsApp**.
 5. **After the flood:** pick the month the water went down → the month to sow again and which crops fit.
